@@ -1,0 +1,18 @@
+body{
+     font-family: Arial, sans-serif;
+
+}
+nav{
+       background-color: yellow;
+    padding: 15px 20px;
+}
+nav .logo{
+    color: orange;
+    font-size: 24px;
+    font-weight: bold;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
